@@ -33,5 +33,10 @@ module.exports = {
       bundler: 'metro',
     },
     plugins: ['expo-router', 'expo-font'],
+    extra: {
+      eas: {
+        projectId: 'b0e769a2-f7a3-4502-b14a-3373a65008ce',
+      },
+    },
   },
 };
