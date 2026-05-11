@@ -1,5 +1,5 @@
 // Configurações do App Expo
-const backgroundColor = '#f8f9fa'; // Colors.dark.background
+const backgroundColor = '#000000'; // Colors.dark.background
 
 module.exports = {
   expo: {
